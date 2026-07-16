@@ -3,15 +3,15 @@ import { Tilt } from "./Tilt";
 import { Compass, Sparkles, Scale, Users, CalendarPlus, Bookmark } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useT } from "@/lib/i18n";
-import step1 from "@/assets/rank-step1.png.asset.json";
-import step2 from "@/assets/rank-step2.png.asset.json";
-import step3 from "@/assets/rank-step3.png.asset.json";
-import profile from "@/assets/profile.png.asset.json";
-import planEdit from "@/assets/plan-edit.png.asset.json";
-import planSave from "@/assets/plan-save.png.asset.json";
+import step1 from "@/assets/rank-step1.png";
+import step2 from "@/assets/rank-step2.png";
+import step3 from "@/assets/rank-step3.png";
+import profile from "@/assets/profile.png";
+import planEdit from "@/assets/plan-edit.png";
+import planSave from "@/assets/plan-save.png";
 
 const icons: LucideIcon[] = [Compass, Sparkles, Scale, CalendarPlus, Bookmark, Users];
-const imgs = [step1.url, step2.url, step3.url, planEdit.url, planSave.url, profile.url];
+const imgs = [step1, step2, step3, planEdit, planSave, profile];
 const ids = ["features", undefined, undefined, undefined, undefined, undefined];
 
 export function Features() {
@@ -48,7 +48,7 @@ export function Features() {
                         src={imgs[i]}
                         alt={f.title}
                         loading="lazy"
-                        className="block w-[54rem] max-w-none h-auto object-contain drop-shadow-2xl"
+                        className="block w-full max-w-[22rem] sm:max-w-[28rem] md:max-w-none md:w-[54rem] h-auto object-contain drop-shadow-2xl"
                       />
                     </div>
                   </Tilt>

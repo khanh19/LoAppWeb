@@ -1,10 +1,10 @@
 import { Reveal } from "./Reveal";
 import { useT } from "@/lib/i18n";
-import nam from "@/assets/team-nam.png.asset.json";
-import phuc from "@/assets/team-phuc.png.asset.json";
-import khanh from "@/assets/team-khanh.png.asset.json";
+import nam from "@/assets/team-nam.png";
+import phuc from "@/assets/team-phuc.png";
+import khanh from "@/assets/team-khanh.png";
 
-const imgs = [nam.url, phuc.url, khanh.url];
+const imgs = [nam, phuc, khanh];
 
 export function Team() {
   const { t } = useT();

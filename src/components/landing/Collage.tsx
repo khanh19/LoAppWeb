@@ -1,12 +1,12 @@
 import { ArrowRight } from "lucide-react";
 import { Reveal } from "./Reveal";
 import { useT } from "@/lib/i18n";
-import c1 from "@/assets/discover-restaurants.png.asset.json";
-import c2 from "@/assets/discover-cafes.png.asset.json";
-import c3 from "@/assets/discover-bars.png.asset.json";
-import c4 from "@/assets/discover-brunch.png.asset.json";
-import c5 from "@/assets/discover-events.png.asset.json";
-import c6 from "@/assets/discover-hidden.png.asset.json";
+import c1 from "@/assets/discover-restaurants.png";
+import c2 from "@/assets/discover-cafes.png";
+import c3 from "@/assets/discover-bars.png";
+import c4 from "@/assets/discover-brunch.png";
+import c5 from "@/assets/discover-events.png";
+import c6 from "@/assets/discover-hidden.png";
 
 function Tile({
   tile,
@@ -36,12 +36,12 @@ function Tile({
 export function Collage() {
   const { t } = useT();
   const tiles = [
-    { src: c1.url, alt: "Intimate fine-dining booth in a Vietnamese restaurant", label: t.collage.tiles.restaurants },
-    { src: c2.url, alt: "Ollin café storefront in Saigon", label: t.collage.tiles.cafes, aspectClass: "aspect-[3/2]" },
-    { src: c3.url, alt: "Saigon Bodega bar and night club at night", label: t.collage.tiles.bars },
-    { src: c4.url, alt: "Vietnamese food bowl with fresh herbs", label: t.collage.tiles.brunch },
-    { src: c5.url, alt: "A by T.U.N.C lounge space in Saigon", label: t.collage.tiles.events },
-    { src: c6.url, alt: "Historic Cafe Giang storefront in Hanoi", label: t.collage.tiles.hidden },
+    { src: c1, alt: "Intimate fine-dining booth in a Vietnamese restaurant", label: t.collage.tiles.restaurants },
+    { src: c2, alt: "Ollin café storefront in Saigon", label: t.collage.tiles.cafes, aspectClass: "aspect-[3/2]" },
+    { src: c3, alt: "Saigon Bodega bar and night club at night", label: t.collage.tiles.bars },
+    { src: c4, alt: "Vietnamese food bowl with fresh herbs", label: t.collage.tiles.brunch },
+    { src: c5, alt: "A by T.U.N.C lounge space in Saigon", label: t.collage.tiles.events },
+    { src: c6, alt: "Historic Cafe Giang storefront in Hanoi", label: t.collage.tiles.hidden },
   ];
 
   return (

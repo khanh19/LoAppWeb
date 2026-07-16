@@ -1,15 +1,15 @@
 import { Reveal } from "./Reveal";
 import { useT } from "@/lib/i18n";
-import hanoi from "@/assets/city-hanoi.png.asset.json";
-import hcmc from "@/assets/city-hcmc.png.asset.json";
-import danang from "@/assets/city-danang.png.asset.json";
+import hanoi from "@/assets/city-hanoi.png";
+import hcmc from "@/assets/city-hcmc.png";
+import danang from "@/assets/city-danang.png";
 
 export function Cities() {
   const { t } = useT();
   const cities = [
-    { name: t.cities.names.hanoi, country: t.cities.names.country, img: hanoi.url },
-    { name: t.cities.names.hcmc, country: t.cities.names.country, img: hcmc.url },
-    { name: t.cities.names.danang, country: t.cities.names.country, img: danang.url },
+    { name: t.cities.names.hanoi, country: t.cities.names.country, img: hanoi },
+    { name: t.cities.names.hcmc, country: t.cities.names.country, img: hcmc },
+    { name: t.cities.names.danang, country: t.cities.names.country, img: danang },
   ];
   return (
     <section id="cities" className="bg-background py-24 md:py-32">

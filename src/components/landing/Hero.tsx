@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import heroLogin from "@/assets/hero-login.png.asset.json";
-import heroPattern from "@/assets/hero-pattern.png.asset.json";
+import heroLogin from "@/assets/hero-login.png";
+import heroPattern from "@/assets/hero-pattern.png";
 import { StoreButtons } from "./StoreButtons";
 import BlurText from "./BlurText";
 import ShinyText from "./ShinyText";
@@ -16,7 +16,7 @@ export function Hero() {
       {/* food pattern background */}
       <div
         className="pattern-pan pointer-events-none absolute inset-0 bg-repeat opacity-100"
-        style={{ backgroundImage: `url(${heroPattern.url})`, backgroundSize: "480px" }}
+        style={{ backgroundImage: `url(${heroPattern})`, backgroundSize: "480px" }}
       />
       {/* subtle blue glow behind the phone frame */}
 
@@ -88,7 +88,7 @@ export function Hero() {
                 {/* Dynamic Island */}
                 <div className="absolute left-1/2 top-2.5 z-10 h-[1.4rem] w-[5.5rem] -translate-x-1/2 rounded-full bg-black" />
                 <img
-                  src={heroLogin.url}
+                  src={heroLogin}
                   alt="Lô! app login screen — Your vibe, your scene, your Lô!"
                   className="aspect-[9/19.5] w-full object-cover object-top brightness-110 contrast-105"
                 />
