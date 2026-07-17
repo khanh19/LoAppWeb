@@ -1,0 +1,2 @@
+-- Optional seed data for local development.
+-- Keep empty for now; interest submissions come from the form.
