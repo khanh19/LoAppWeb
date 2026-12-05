@@ -19,6 +19,10 @@ const en = {
     h1_a: "Your scene",
     h1_b: "is calling",
     sub: "The easiest way to explore, rank and plan the best restaurants, cafés, bars and hidden gems — with your people.",
+    screenTagline: "Your vibe, your scene, your Lô!",
+    screenCta: "Login or Sign up",
+    screenLegal: "By continuing, you agree to Lo's",
+    screenTerms: "Terms and Conditions",
   },
   collage: {
     eyebrow: "Discover",
@@ -179,6 +183,10 @@ const vi: Dict = {
     h1_a: "Thành phố",
     h1_b: "đang gọi bạn",
     sub: "Cách dễ nhất để khám phá, xếp hạng và lên kế hoạch cho những quán ăn, cà phê, quầy bar và địa điểm bí mật đỉnh nhất — cùng hội bạn.",
+    screenTagline: "Vibe của bạn, thành phố của bạn, Lô!",
+    screenCta: "Đăng nhập hoặc đăng ký",
+    screenLegal: "Khi tiếp tục, bạn đồng ý với",
+    screenTerms: "Điều khoản và Điều kiện",
   },
   collage: {
     eyebrow: "Khám phá",
