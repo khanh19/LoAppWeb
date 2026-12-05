@@ -1,10 +1,12 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Logo } from "./Logo";
+import { DownloadNoticeDialog, type DownloadNotice } from "./StoreButtons";
 import { useT } from "@/lib/i18n";
 
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
+  const [notice, setNotice] = useState<DownloadNotice>(null);
   const { lang, setLang, t } = useT();
 
   useEffect(() => {
@@ -49,7 +51,7 @@ export function Nav() {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
         <a href="#top" className="flex items-center">
-          <Logo light={!scrolled} className="h-9" />
+          <Logo light={!scrolled} className="h-14 md:h-16" />
         </a>
         <nav className="hidden items-center gap-8 md:flex">
           {links.map((l) => (
@@ -89,8 +91,9 @@ export function Nav() {
               EN
             </button>
           </div>
-          <a
-            href="#get-app"
+          <button
+            type="button"
+            onClick={() => setNotice("general")}
             className={`hidden rounded-full px-5 py-2.5 text-sm font-semibold transition-all hover:scale-105 sm:inline-flex ${
               scrolled
                 ? "bg-primary text-primary-foreground"
@@ -98,9 +101,10 @@ export function Nav() {
             }`}
           >
             {t.nav.getApp}
-          </a>
+          </button>
         </div>
       </div>
+      <DownloadNoticeDialog notice={notice} onClose={() => setNotice(null)} />
     </motion.header>
   );
 }

@@ -79,7 +79,6 @@ export function Contact() {
               onSubmit={handleSubmit}
               className="relative rounded-3xl border border-border bg-card p-8 shadow-sm md:p-10"
             >
-              {/* Honeypot — hidden from users, bots often fill it */}
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute -left-[9999px] h-0 w-0 overflow-hidden opacity-0"

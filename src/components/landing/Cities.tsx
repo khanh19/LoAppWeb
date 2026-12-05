@@ -34,12 +34,11 @@ export function Cities() {
                   loading="lazy"
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary/85 via-primary/10 to-transparent" />
-                <div className="absolute bottom-0 left-0 p-6">
-                  <p className="text-xs font-medium uppercase tracking-widest text-primary-foreground/70">
+                <div className="absolute bottom-0 left-0 p-6 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
+                  <p className="text-xs font-medium uppercase tracking-widest text-white/80">
                     {c.country}
                   </p>
-                  <h3 className="text-2xl font-bold text-primary-foreground">{c.name}</h3>
+                  <h3 className="text-2xl font-bold text-white">{c.name}</h3>
                 </div>
               </div>
             </Reveal>

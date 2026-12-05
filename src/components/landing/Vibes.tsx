@@ -3,12 +3,7 @@ import { Coffee, Sparkles, Moon, Gem } from "lucide-react";
 import { useT } from "@/lib/i18n";
 
 const icons = [Coffee, Sparkles, Moon, Gem];
-const bgs = [
-  "bg-[oklch(0.93_0.02_253.9)]",
-  "bg-[oklch(0.90_0.08_84.5)]",
-  "bg-[oklch(0.88_0.03_264.7)]",
-  "bg-[oklch(0.95_0.02_253.9)]",
-];
+const bgs = ["bg-mint", "bg-accent", "bg-paper", "bg-secondary"];
 
 export function Vibes() {
   const { t } = useT();
@@ -33,12 +28,12 @@ export function Vibes() {
                 <div
                   className={`flex items-start gap-4 rounded-3xl p-6 transition-transform hover:scale-[1.02] ${bgs[i]}`}
                 >
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-card text-primary">
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white text-primary">
                     <Icon className="h-6 w-6" strokeWidth={1.75} />
                   </span>
                   <div>
-                    <h3 className="text-xl font-bold text-primary">{v.title}</h3>
-                    <p className="mt-1 text-primary/70">{v.copy}</p>
+                    <h3 className="text-xl font-bold text-ink">{v.title}</h3>
+                    <p className="mt-1 text-ink/70">{v.copy}</p>
                   </div>
                 </div>
               </Reveal>
