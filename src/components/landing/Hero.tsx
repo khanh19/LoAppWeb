@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import heroLogin from "@/assets/hero-login.png";
-import heroPattern from "@/assets/hero-pattern.png";
+import heroFood from "@/assets/hero-food-pattern.svg";
 import { StoreButtons } from "./StoreButtons";
 import BlurText from "./BlurText";
 import ShinyText from "./ShinyText";
@@ -11,12 +11,15 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="gradient-hero relative min-h-screen w-full overflow-hidden md:min-h-[115vh]"
+      className="relative min-h-screen w-full overflow-hidden bg-ink md:min-h-[115vh]"
     >
-      {/* food pattern background */}
       <div
-        className="pattern-pan pointer-events-none absolute inset-0 bg-repeat opacity-100"
-        style={{ backgroundImage: `url(${heroPattern})`, backgroundSize: "480px" }}
+        aria-hidden
+        className="pointer-events-none absolute inset-0 bg-repeat"
+        style={{
+          backgroundImage: `url(${heroFood})`,
+          backgroundSize: "625px 535px",
+        }}
       />
       {/* subtle blue glow behind the phone frame */}
 
@@ -70,7 +73,7 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.55 }}
             className="mt-8"
           >
-            <StoreButtons variant="light" />
+            <StoreButtons />
           </motion.div>
         </div>
 

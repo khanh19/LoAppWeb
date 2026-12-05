@@ -33,18 +33,16 @@ export function FinalCta() {
     <section id="get-app" className="bg-background py-24 md:py-32">
       <div className="mx-auto max-w-5xl px-5 md:px-8">
         <Reveal>
-          <div className="gradient-punch relative overflow-hidden rounded-[2.5rem] px-8 py-16 text-center text-primary md:px-16 md:py-24">
-            <div className="absolute -right-16 -top-16 h-64 w-64 rounded-full bg-white/30 blur-3xl" />
-            <div className="absolute -bottom-16 -left-16 h-64 w-64 rounded-full bg-white/20 blur-3xl" />
+          <div className="relative overflow-hidden rounded-[2.5rem] bg-primary px-8 py-16 text-center text-ink-foreground md:px-16 md:py-24">
             <div className="relative">
               <h2 className="text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">
                 {t.finalCta.title}
               </h2>
-              <p className="mx-auto mt-5 max-w-lg text-lg text-primary/80">
+              <p className="mx-auto mt-5 max-w-lg text-lg text-ink-foreground/80">
                 {t.finalCta.sub}
               </p>
               <div className="mt-9 flex justify-center">
-                <StoreButtons variant="light" />
+                <StoreButtons />
               </div>
             </div>
           </div>

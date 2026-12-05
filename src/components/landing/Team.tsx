@@ -3,8 +3,10 @@ import { useT } from "@/lib/i18n";
 import nam from "@/assets/team-nam.png";
 import phuc from "@/assets/team-phuc.png";
 import khanh from "@/assets/team-khanh.png";
+import thu from "@/assets/team-thu.png";
+import stephen from "@/assets/team-stephen.png";
 
-const imgs = [nam, phuc, khanh];
+const imgs = [nam, phuc, khanh, thu, stephen];
 
 export function Team() {
   const { t } = useT();
@@ -25,9 +27,9 @@ export function Team() {
           </div>
         </Reveal>
 
-        <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-3 md:gap-8">
+        <div className="flex flex-wrap justify-center gap-x-8 gap-y-12">
           {t.team.members.map((m, i) => (
-            <Reveal key={m.name} delay={i * 0.1} y={40}>
+            <Reveal key={m.name} delay={i * 0.1} y={40} className="w-full sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.4rem)]">
               <figure className="group flex flex-col items-center text-center">
                 <div className="relative mb-6 overflow-hidden rounded-[2rem] border border-border bg-card shadow-lg">
                   <div className="absolute -inset-2 -z-10 rounded-[2.5rem] bg-accent/20 blur-2xl" />
