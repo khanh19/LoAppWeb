@@ -6,7 +6,10 @@ import khanh from "@/assets/team-khanh.png";
 import thu from "@/assets/team-thu.png";
 import stephen from "@/assets/team-stephen.png";
 
-const imgs = [nam, phuc, khanh, thu, stephen];
+const rows = [
+  [nam, khanh],
+  [phuc, thu, stephen],
+];
 
 export function Team() {
   const { t } = useT();
@@ -27,27 +30,39 @@ export function Team() {
           </div>
         </Reveal>
 
-        <div className="flex flex-wrap justify-center gap-x-8 gap-y-12">
-          {t.team.members.map((m, i) => (
-            <Reveal key={m.name} delay={i * 0.1} y={40} className="w-full sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.4rem)]">
-              <figure className="group flex flex-col items-center text-center">
-                <div className="relative mb-6 overflow-hidden rounded-[2rem] border border-border bg-card shadow-lg">
-                  <div className="absolute -inset-2 -z-10 rounded-[2.5rem] bg-accent/20 blur-2xl" />
-                  <img
-                    src={imgs[i]}
-                    alt={`${m.name} — ${m.role}`}
-                    loading="lazy"
-                    className="aspect-square w-full max-w-[20rem] object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                </div>
-                <figcaption>
-                  <h3 className="text-2xl font-extrabold tracking-tight">{m.name}</h3>
-                  <p className="mt-1 text-sm font-semibold uppercase tracking-widest text-accent">
-                    {m.role}
-                  </p>
-                </figcaption>
-              </figure>
-            </Reveal>
+        <div className="flex flex-col gap-y-12">
+          {rows.map((row, rowIndex) => (
+            <div key={rowIndex} className="flex flex-wrap justify-center gap-x-8">
+              {row.map((img, i) => {
+                const m = t.team.members[rowIndex === 0 ? i : i + 2];
+                return (
+                  <Reveal
+                    key={m.name}
+                    delay={(rowIndex * 2 + i) * 0.1}
+                    y={40}
+                    className="w-full sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.4rem)]"
+                  >
+                    <figure className="group flex flex-col items-center text-center">
+                      <div className="relative mb-6 overflow-hidden rounded-[2rem] border border-border bg-card shadow-lg">
+                        <div className="absolute -inset-2 -z-10 rounded-[2.5rem] bg-accent/20 blur-2xl" />
+                        <img
+                          src={img}
+                          alt={`${m.name} — ${m.role}`}
+                          loading="lazy"
+                          className="aspect-square w-full max-w-[20rem] object-cover transition-transform duration-500 group-hover:scale-105"
+                        />
+                      </div>
+                      <figcaption>
+                        <h3 className="text-2xl font-extrabold tracking-tight">{m.name}</h3>
+                        <p className="mt-1 text-sm font-semibold uppercase tracking-widest text-accent">
+                          {m.role}
+                        </p>
+                      </figcaption>
+                    </figure>
+                  </Reveal>
+                );
+              })}
+            </div>
           ))}
         </div>
       </div>
