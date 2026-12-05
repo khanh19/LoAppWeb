@@ -121,8 +121,8 @@ const en = {
     sub: "A small crew obsessed with food, cities, and the moments in between.",
     members: [
       { name: "Nam Nguyen", role: "Co-Founder · Head of Product" },
-      { name: "Phuc Dinh", role: "Head of UI/UX Design" },
       { name: "Khanh Pham", role: "Co-Founder · Head of Engineering" },
+      { name: "Phuc Dinh", role: "Head of UI/UX Design" },
       { name: "Thu Nguyen", role: "Head of Marketing" },
       { name: "Stephen Nguyen", role: "Applied AI Engineer" },
     ],
@@ -281,8 +281,8 @@ const vi: Dict = {
     sub: "Một nhóm nhỏ mê ẩm thực, mê du lịch và mê khám phá.",
     members: [
       { name: "Nam Nguyen", role: "Đồng sáng lập · Head of Product" },
-      { name: "Phuc Dinh", role: "Head of UI/UX Design" },
       { name: "Khanh Pham", role: "Đồng sáng lập · Head of Engineering" },
+      { name: "Phuc Dinh", role: "Head of UI/UX Design" },
       { name: "Thu Nguyen", role: "Head of Marketing" },
       { name: "Stephen Nguyen", role: "Applied AI Engineer" },
     ],
