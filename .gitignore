@@ -9,15 +9,18 @@ lerna-debug.log*
 
 node_modules
 dist
+
+# Local Supabase project URL, publishable key, and CLI link state
+.env
+.env.*
+!.env.example
+supabase/.temp/
 dist-ssr
 .output
 .vinxi
 .tanstack/**
 .nitro
 *.local
-.env
-.env.*
-!.env.example
 
 # Wrangler / Cloudflare
 .wrangler/

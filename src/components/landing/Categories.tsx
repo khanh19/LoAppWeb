@@ -29,7 +29,7 @@ export function Categories() {
             return (
               <Reveal key={c.label} delay={i * 0.05}>
                 <div className="group flex flex-col items-center gap-3 rounded-3xl border border-border bg-card p-6 transition-all hover:-translate-y-1.5 hover:border-transparent hover:shadow-xl">
-                  <span className="gradient-punch flex h-14 w-14 items-center justify-center rounded-2xl text-primary shadow-md transition-transform group-hover:scale-110">
+                  <span className="gradient-punch flex h-14 w-14 items-center justify-center rounded-2xl text-ink shadow-md transition-transform group-hover:scale-110">
                     <Icon className="h-7 w-7" strokeWidth={1.5} />
                   </span>
                   <span className="text-sm font-semibold">{c.label}</span>
