@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import heroLogin from "@/assets/hero-login.png";
+import logo from "@/assets/lo-logo.png";
 import heroFood from "@/assets/hero-food-pattern.svg";
 import { StoreButtons } from "./StoreButtons";
 import BlurText from "./BlurText";
@@ -7,7 +7,7 @@ import ShinyText from "./ShinyText";
 import { useT } from "@/lib/i18n";
 
 export function Hero() {
-  const { t, lang } = useT();
+  const { t, lang, setLang } = useT();
   return (
     <section
       id="top"
@@ -87,14 +87,64 @@ export function Hero() {
           <div className="absolute -inset-3 -z-10 rounded-[4rem] phone-glow blur-2xl" />
           <div className="relative mx-auto w-[19rem] rounded-[3rem] iphone-silver p-[3px] shadow-2xl md:w-[21rem]">
             <div className="relative overflow-hidden rounded-[2.85rem] iphone-silver p-2">
-              <div className="relative overflow-hidden rounded-[2.4rem] bg-black">
-                {/* Dynamic Island */}
-                <div className="absolute left-1/2 top-2.5 z-10 h-[1.4rem] w-[5.5rem] -translate-x-1/2 rounded-full bg-black" />
-                <img
-                  src={heroLogin}
-                  alt="Lô! app login screen — Your vibe, your scene, your Lô!"
-                  className="aspect-[9/19.5] w-full object-cover object-top brightness-110 contrast-105"
+              <div className="relative aspect-[9/19.5] overflow-hidden rounded-[2.4rem] bg-black">
+                <video
+                  ref={(node) => {
+                    if (node) node.muted = true;
+                  }}
+                  className="absolute inset-0 h-full w-full object-cover motion-reduce:hidden"
+                  src="/hero-intro.mp4"
+                  poster="/hero-intro-poster.jpg"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="auto"
+                  aria-hidden
                 />
+                <img
+                  src="/hero-intro-poster.jpg"
+                  alt=""
+                  className="absolute inset-0 hidden h-full w-full object-cover motion-reduce:block"
+                />
+                <div
+                  aria-hidden
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/25 via-transparent to-black/35"
+                />
+                <div className="absolute left-1/2 top-2.5 z-20 h-[1.4rem] w-[5.5rem] -translate-x-1/2 rounded-full bg-black" />
+                <div className="absolute right-3 top-12 z-20 flex rounded-full bg-white/80 p-0.5 text-[11px] font-semibold text-ink backdrop-blur-md">
+                  <button
+                    type="button"
+                    onClick={() => setLang("en")}
+                    className={`rounded-full px-2.5 py-1 ${lang === "en" ? "bg-primary text-white" : ""}`}
+                  >
+                    EN
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setLang("vi")}
+                    className={`rounded-full px-2.5 py-1 ${lang === "vi" ? "bg-primary text-white" : ""}`}
+                  >
+                    VI
+                  </button>
+                </div>
+                <div className="relative z-10 flex h-full flex-col items-start px-4 pb-6 pt-16 text-left">
+                  <img src={logo} alt="Lô!" className="h-16 w-auto" />
+                  <p className="mt-2 whitespace-nowrap font-sans text-[13px] font-medium leading-none text-white">
+                    {t.hero.screenTagline}
+                  </p>
+                  <div className="mt-auto w-full text-center">
+                    <div className="rounded-full bg-primary py-3.5 text-[15px] font-semibold text-white">
+                      {t.hero.screenCta}
+                    </div>
+                    <p className="mt-3 text-[10px] leading-snug text-white">
+                      {t.hero.screenLegal}
+                      <span className="mt-0.5 block underline underline-offset-2">
+                        {t.hero.screenTerms}
+                      </span>
+                    </p>
+                  </div>
+                </div>
               </div>
             </div>
             {/* side buttons */}
