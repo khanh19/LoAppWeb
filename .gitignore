@@ -26,6 +26,10 @@ dist-ssr
 .wrangler/
 .dev.vars
 
+# Supabase local secrets
+supabase/.env
+supabase/functions/.env
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
