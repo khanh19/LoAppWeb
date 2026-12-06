@@ -32,7 +32,7 @@ export function Team() {
 
         <div className="flex flex-col gap-y-12">
           {rows.map((row, rowIndex) => (
-            <div key={rowIndex} className="flex flex-wrap justify-center gap-x-8">
+            <div key={rowIndex} className="flex flex-wrap justify-center gap-x-8 gap-y-12">
               {row.map((img, i) => {
                 const m = t.team.members[rowIndex === 0 ? i : i + 2];
                 return (
@@ -52,9 +52,9 @@ export function Team() {
                           className="aspect-square w-full max-w-[20rem] object-cover transition-transform duration-500 group-hover:scale-105"
                         />
                       </div>
-                      <figcaption>
+                      <figcaption className="w-full max-w-[20rem]">
                         <h3 className="text-2xl font-extrabold tracking-tight">{m.name}</h3>
-                        <p className="mt-1 text-sm font-semibold uppercase tracking-widest text-accent">
+                        <p className="mt-1 text-xs font-semibold uppercase leading-snug tracking-widest text-accent">
                           {m.role}
                         </p>
                       </figcaption>
